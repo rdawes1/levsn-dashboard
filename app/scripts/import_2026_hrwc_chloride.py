@@ -22,7 +22,7 @@ import collections, csv, json, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path("/Users/robertdawes/Desktop/Lake Erie Volunteer Science Network")
-SRC = ROOT / "2026 Data" / "HuronRiverWatershedCouncil-Chloride-11-23-26.csv"
+SRC = ROOT / "2026 Data" / "HuronRiverWatershedCouncil-Chloride-11-30-26.csv"
 BASE = "appVBC2SUwFcom2p5"
 YEAR = 2026
 ORG = "Huron River Watershed Council"
